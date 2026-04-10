@@ -1,0 +1,18 @@
+{
+  "id": "test",
+  "name": "test",
+  "author": "pieeebot",
+  "description": "test",
+  "category": [
+    "DLC",
+    "Skin",
+    "Texture",
+    "World",
+    "Mod"
+  ],
+  "thumbnail": "Untitled.png",
+  "zips": {
+    "test.zip": "{DLCDir}"
+  },
+  "version": "test"
+}
